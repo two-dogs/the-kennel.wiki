@@ -1,0 +1,1 @@
+follow the instructions found here, trouble-shoot it yourself or share the link for help from channel, https://wiki.ubuntu.com/Audio/AlsaInfo
