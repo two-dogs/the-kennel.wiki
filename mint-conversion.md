@@ -1,0 +1,1 @@
+mint to ubuntu conversion by mint version, http://www.linuxmint.com/oldreleases.php
