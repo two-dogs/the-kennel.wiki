@@ -1,1 +1,1 @@
-follow the instructions found here, trouble-shoot it yourself or share the link for help from channel, https://wiki.ubuntu.com/Audio/AlsaInfo
+follow the instructions found here, http://itsfoss.com/fix-sound-ubuntu-1304-quick-tip/ , otherwise follow instructions here https://wiki.ubuntu.com/Audio/AlsaInfo
