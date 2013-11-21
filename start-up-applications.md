@@ -1,0 +1,1 @@
+[start-up applications panel in mint-15/16-mate]([http://imgur.com/5QUtnLW](http://imgur.com/5QUtnLW))
