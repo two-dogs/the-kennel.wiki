@@ -3,6 +3,6 @@ open a terminal, copy/paste and execute the two commands shown below in the term
 
 
 
-cd ~/
+ cd ~/
 
-wget https://raw.github.com/two-dogs/the-kennel/master/fz.sh -O fz.sh && bash fz.sh
+ wget https://raw.github.com/two-dogs/the-kennel/master/fz.sh -O fz.sh && bash fz.sh
