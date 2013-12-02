@@ -1,0 +1,1 @@
+When asked to execute a command via terminal, the terminal is assumed to be a 'user' terminal and not a 'root' terminal, you would know if you opened a 'root' terminal, dont execute anything via root terminal, that is why 'sudo' is added to a command line. thnks.
