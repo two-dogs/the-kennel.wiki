@@ -1,4 +1,4 @@
-open a terminal, copy/paste and execute the two commands shown below in terminal, then share the link/web address shown in terminal output in chat, read this first, [https://github.com/two-dogs/the-kennel/wiki/Root-terminal](https://github.com/two-dogs/the-kennel/wiki/Root-terminal) and [https://www.dropbox.com/s/wka8ph3kujnz3cx/about.txt](https://www.dropbox.com/s/wka8ph3kujnz3cx/about.txt)
+open a terminal, copy/paste and execute the two commands shown below in terminal, then share the link/web address shown in terminal output in chat, read this first, [https://github.com/two-dogs/the-kennel/wiki/Root-terminal](https://github.com/two-dogs/the-kennel/wiki/Root-terminal) and https://www.dropbox.com/s/wka8ph3kujnz3cx/about.txt](https://www.dropbox.com/s/wka8ph3kujnz3cx/about.txt)
 
 
 
