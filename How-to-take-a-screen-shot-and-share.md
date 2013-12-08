@@ -8,7 +8,7 @@ or
 the pic should get saved to **~/Pictures/**
 then upload, use one of these sites to post/upload the snapshot
 
+[http://imagebin.org/?page=add](http://imagebin.org/?page=add)
 [http://imgur.com/](http://imgur.com/)
-[http://imagebin.ca/](http://imagebin.ca/)
 
 then **share** the link/url/web-address created by your upload on the **channel**. 
