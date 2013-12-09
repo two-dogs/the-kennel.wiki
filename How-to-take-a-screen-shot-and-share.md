@@ -8,9 +8,9 @@ keyboard entry,
 * the pic should get saved to **~/Pictures/**
 * **upload**, use one of these sites to post/upload the **snapshot**
 
+1. [http://imagebin.ca/](http://imagebin.ca/)
 1. [http://imagebin.org/?page=add](http://imagebin.org/?page=add)
 1. [http://imgur.com/](http://imgur.com/)
-1. [http://imagebin.ca/](http://imagebin.ca/)
 
 
 * **share** the link/url/web-address created by your upload on the **channel**. 
