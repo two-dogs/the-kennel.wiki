@@ -12,4 +12,5 @@ keyboard entry,
 1. [http://imgur.com/](http://imgur.com/)
 1. [http://imagebin.ca/](http://imagebin.ca/)
 
+
 * **share** the link/url/web-address created by your upload on the **channel**. 
