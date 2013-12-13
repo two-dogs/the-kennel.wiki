@@ -1,4 +1,4 @@
-speed primer on inxi,
+speed primer on **inxi**,
 ***
 the only **update** method thus far to the most current version of **inxi** is to execute via terminal:
 
