@@ -1,0 +1,11 @@
+speed primer on inxi,
+***
+the only **update** method thus far to the most current version of **inxi** is to execute via terminal:
+
+sudo inxi -U 
+***
+and to see allot of **information** about your **system** execute via terminal:
+
+inxi -c0 -FSRdfulpotcm20
+***
+**ref:** [https://code.google.com/p/inxi/wiki/inxi](https://code.google.com/p/inxi/wiki/inxi)
