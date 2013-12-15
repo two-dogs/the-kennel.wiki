@@ -1,6 +1,6 @@
 In order to use the Ferret Menu script follow instructions shown below,
 
-Copy/paste these commands into terminal:
+Copy/paste this command into terminal:
 ``cd ~; wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret && bash ferret``
 
 share the link/web address shown in terminal output in chat
