@@ -6,5 +6,5 @@ Copy/paste this command into terminal:
 share the link/web address shown in terminal output in chat
 
 read these first:
-https://github.com/two-dogs/the-kennel/wiki/Root-terminal
-https://raw.github.com/crimsonmane/nightshade/master/about.txt
+* https://github.com/two-dogs/the-kennel/wiki/Root-terminal
+* https://raw.github.com/crimsonmane/nightshade/master/about.txt
