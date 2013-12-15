@@ -1,10 +1,11 @@
 In order to use the Ferret Menu script follow instructions shown below,
 
+Copy/paste these commands into terminal:
+``cd ~
+wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret && bash ferret``
 
-open a terminal, copy/paste and execute the two commands shown below in terminal, then share the link/web address shown in terminal output in chat, read this first, https://github.com/two-dogs/the-kennel/wiki/Root-terminal and https://raw.github.com/crimsonmane/nightshade/master/about.txt
+share the link/web address shown in terminal output in chat
 
-
-
-cd ~/
-
-wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret && bash ferret
+read these first:
+https://github.com/two-dogs/the-kennel/wiki/Root-terminal
+https://raw.github.com/crimsonmane/nightshade/master/about.txt
