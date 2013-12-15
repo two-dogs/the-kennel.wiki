@@ -1,2 +1,2 @@
-When asked to execute a command via terminal, the terminal is assumed to be a 'user' terminal and **not a 'root' terminal**, you would know if you opened a 'root' terminal, **dont execute via root terminal**, 'sudo' is added to a command line when needed.
+When asked to execute a command via terminal, the terminal is assumed to be a 'user' terminal and **not a 'root' terminal**, you would know if you opened a 'root' terminal, **dont execute via root terminal**, 'sudo/gksu/kdesu' is added to a command line when needed.
 Thnks.
