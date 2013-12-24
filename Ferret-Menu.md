@@ -1,4 +1,4 @@
-In order to use the Ferret Menu script follow instructions shown below,
+In order to use the Ferret Menu script follow instructions shown below,![Ferret](http://farm3.staticflickr.com/2690/4456178872_f998b04577_o.jpg)
 
 Copy/paste this command into terminal:
 ``cd ~ ; wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret && bash ferret``
