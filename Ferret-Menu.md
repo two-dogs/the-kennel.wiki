@@ -8,5 +8,6 @@ The script will automatically run. When prompted at the menu, enter the number/o
 read these first:
 * https://github.com/two-dogs/the-kennel/wiki/Root-terminal
 * https://raw.github.com/crimsonmane/nightshade/master/about.txt
+* https://github.com/crimsonmane/nightshade/wiki/ferret-wiki
 
 ref:[Ferret Menu Script](https://raw.github.com/crimsonmane/nightshade/master/ferret)
