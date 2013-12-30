@@ -1,7 +1,7 @@
 _synaptic_, also called 'package manager'on most mint desktop menus can be used to;
-search for software
-install software
-remove packages(software)
+* search for software
+* install software
+* remove packages(software)
 
 follow the links for instructions;
 * http://www.nongnu.org/synaptic/action.html
