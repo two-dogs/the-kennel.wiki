@@ -1,4 +1,4 @@
-_synaptic_, also called '**package manager**' on most mint desktop menus can be used to;
+**_synaptic_**, also called '**package manager**' on most mint desktop menus can be used to;
 * search for software
 * install software
 * remove packages(software)
