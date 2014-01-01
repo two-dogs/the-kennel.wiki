@@ -1,6 +1,6 @@
 Follow the link/s to possible options,
-* https://www.google.com/search?q=mint+uefi+install and 
-* https://wiki.ubuntu.com/EFIBootLoaders & 
+* https://www.google.com/search?q=mint+uefi+install 
+* https://wiki.ubuntu.com/EFIBootLoaders 
 * https://help.ubuntu.com/community/UEFI 
 
 How to install Linux on UEFI systems where GRUB fail to install;
