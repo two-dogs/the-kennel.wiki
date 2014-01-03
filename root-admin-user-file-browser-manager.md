@@ -8,13 +8,10 @@ so, this is **what you do**, depending on your **desktop**;
 **kdesu and kdesudo** are specific to **kde** desktop and mean open as superuser, 
 **gksu** is equivalent to kdesu/kdesudo and  is used with **cinnamon and mate**.
 
-open a **terminal** and execute:
-using kde,
-kdesudo dolphin
-using mate,     
-gksu caja
-using cinnamon, 
-gksu nemo
+open a **terminal** and execute;
+using kde, `kdesudo dolphin`
+using mate, `gksu caja`
+using cinnamon, `gksu nemo`
 
 one last thing, consider **super user dangerous and unforgiving**, don’t make mistakes or changes you cant reverse, given a choice between file delete and trash, choose trash, **trash does not disappear immediately**, **delete is immediate**.
 
