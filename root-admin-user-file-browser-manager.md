@@ -6,7 +6,7 @@ so, this is **what you do**, depending on your **desktop**;
 * **mate** use     '**caja**'
 
 **kdesu and kdesudo** are specific to **kde** desktop and mean open as superuser, 
-**gksu** is equivalent to kdesu/kdesudo and  is used with **cinnamon and mate**.
+**gksu** is used with **cinnamon and mate** and is equivalent to kdesu/kdesudo.
 
 open a **terminal** and execute;
 * using kde, 
