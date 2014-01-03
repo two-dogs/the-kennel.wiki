@@ -1,6 +1,6 @@
 When you want to make changes to the file system and you get an error about '**not sufficient permission...**' you are being told that the 'user' logged in and using the file-browser does not have sufficient permission to perform the task.
 
-so, this is **what you do**, depending on your **desktop**;
+this is **what you do**, depending on your **desktop**;
 * **kde** use      '**dolphin**'
 * **cinnamon** use '**nemo**'
 * **mate** use     '**caja**'
