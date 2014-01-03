@@ -1,9 +1,9 @@
 when you want to make changes to the file system and you get an error about '**not sufficient permission...**' you are being told that the 'user' logged in and using the file-browser does not have sufficient permission to perform the task.
 
 so, this is **what you do**, depending on your **desktop**;
-**kde** use '**dolphin**'
-**cinnamon** use '**nemo**'
-**mate** use '**caja**'
+* **kde** use '**dolphin**'
+* **cinnamon** use '**nemo**'
+* **mate** use '**caja**'
 
 some of the examples;
 
@@ -11,9 +11,9 @@ some of the examples;
 **gksu** is equivalent to kdesu/kdesudo and  is used with **cinnamon and mate**.
 
 open a **terminal** and execute:
-using kde, **kdesudo dolphin**
-using mate,**gksu caja**
-using cinnamon, **gksu nemo**
+* using kde, **kdesudo dolphin**
+* using mate,**gksu caja**
+* using cinnamon, **gksu nemo**
 
 one last thing, consider **super user dangerous and unforgiving**, don’t make mistakes or changes you cant reverse, given a choice between file delete and trash, choose trash, **trash does not disappear immediately**, **delete is immediate**.
 
