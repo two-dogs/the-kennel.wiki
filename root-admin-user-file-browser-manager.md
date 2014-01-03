@@ -9,7 +9,7 @@ so, this is **what you do**, depending on your **desktop**;
 **gksu** is equivalent to kdesu/kdesudo and  is used with **cinnamon and mate**.
 
 open a **terminal** and execute:
-* using kde,      **kdesudo dolphin**
+* using kde,      kdesudo dolphin
 * using mate,     **gksu caja**
 * using cinnamon, **gksu nemo**
 
