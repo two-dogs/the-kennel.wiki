@@ -2,8 +2,9 @@ Mint-13 and earlier,  press keys ALT+F2, type in the box;
 * **jockey-gtk**
 
 MINT-14, press keys ALT+F2, type in the box;
-* **software-properties-gtk** 
-press enter, look for the tab _Additional Drivers_.
+* **software-properties-gtk**
+
+Press enter, look for the tab _Additional Drivers_.
 
 MINT-15/16, press keys ALT+F2, type in the box;
 * **driver-manager**
