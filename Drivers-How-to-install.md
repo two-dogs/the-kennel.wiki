@@ -1,4 +1,4 @@
-Mint-13 and earlier,  press keys ALT+F2, type in the box;
+Mint-13 and earlier,  press keys ALT+F2, **type in the box**;
 * **jockey-gtk**
 
 MINT-14, press keys ALT+F2, type in the box;
