@@ -10,4 +10,4 @@ Mint specific documentation;
 * http://wiki.mate-desktop.org/
 
 Mint Mate Users Guide
-* http://www.linuxmint.com/documentation/user-guide/english_13.0.pdf
+* http://www.linuxmint.com/documentation/user-guide/english_15.0.pdf
