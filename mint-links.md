@@ -8,3 +8,6 @@ Mint specific documentation;
 * http://userbase.kde.org/Welcome_to_KDE_UserBase
 * http://cinnamon.linuxmint.com/
 * http://wiki.mate-desktop.org/
+
+Mint Mate Users Guide
+* http://www.linuxmint.com/documentation/user-guide/english_13.0.pdf
