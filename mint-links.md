@@ -12,3 +12,6 @@ Mint specific documentation;
 
 Mint Mate Users Guide
 * http://www.linuxmint.com/documentation/user-guide/english_15.0.pdf
+
+Mint Cinnamon Bugs/Issues
+* https://github.com/linuxmint/Cinnamon/issues
