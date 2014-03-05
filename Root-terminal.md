@@ -1,2 +1,6 @@
 When asked to execute a command via terminal, the terminal is assumed to be a 'user' terminal and **not a 'root' terminal**, you would know if you opened a 'root' terminal, **dont execute via root terminal**, 'sudo/gksu/kdesu' is added to a command line when needed, also, **everything between --->        <--- is one command**, not multiples, so do copy paste everything and execute once.
 Thnks.
+
+[INXI FYI](https://github.com/two-dogs/the-kennel/wiki/inxi-quick-primer)
+
+
