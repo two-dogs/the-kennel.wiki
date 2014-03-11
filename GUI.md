@@ -1,5 +1,5 @@
 * IRC=internet relay chat, some server and some channel.
-* GUI=graphical user interface
+* **GUI**=graphical user interface
 * CLI/Terminal=non graphical interface
 * MINT-OS=Mint operating system/s(mate/cinnamon/kde/xfce...etc)
 
