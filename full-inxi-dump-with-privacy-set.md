@@ -2,5 +2,7 @@
 
 
 1> **cd ~/**
+***
+
 
 2> **wget https://raw.github.com/two-dogs/the-kennel/master/fz.sh -O fz.sh && bash fz.sh**
