@@ -2,7 +2,7 @@ When asked to execute a command via terminal, the terminal is assumed to be a 'u
 
 ***
 
-If you are going to **share** the info/output **in chat**,then copy/paste the information/**output to http://pastie.org** or what ever pastebin you prefer and share the link.
+If you are going to **share** the info/output **in chat**,then copy/paste the information/**output to http://pastie.org** or what ever pastebin you prefer and **share the link**.
 
 ***
 
