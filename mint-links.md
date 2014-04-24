@@ -9,6 +9,7 @@ Mint specific documentation;
 * http://cinnamon.linuxmint.com/
 * http://wiki.mate-desktop.org/
 * http://www.linuxmint.com/rel_petra_xfce_whatsnew.php
+* http://docs.xfce.org/
 
 Mint Mate Users Guide
 * http://www.linuxmint.com/documentation/user-guide/english_15.0.pdf
