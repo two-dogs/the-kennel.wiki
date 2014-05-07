@@ -4,6 +4,7 @@ this is **what you do**, depending on your **desktop**;
 * **kde** use      '**dolphin**'
 * **cinnamon** use '**nemo**'
 * **mate** use     '**caja**'
+* **xfce** use '**thunar**'
 
 **kdesu and kdesudo** are specific to **kde** desktop and mean open as superuser, 
 **gksu** is used with **cinnamon and mate** and is equivalent to kdesu/kdesudo.
