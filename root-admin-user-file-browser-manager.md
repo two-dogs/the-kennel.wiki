@@ -19,7 +19,7 @@ open a **terminal** and execute;
 * using cinnamon, 
 `gksu nemo`
 
-* using xfce
+* using xfce,
 `gksu thunar`
 
 one last thing, consider **super user dangerous and unforgiving**, don’t make mistakes or changes you cant reverse, given a choice between file delete and trash, **choose trash**, **trash does not disappear immediately**, **delete is immediate**.
