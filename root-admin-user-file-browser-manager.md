@@ -11,13 +11,16 @@ this is **what you do**, depending on your **desktop**;
 
 open a **terminal** and execute;
 * using kde, 
-* `kdesudo dolphin`
+`kdesudo dolphin`
 
 * using mate, 
-* `gksu caja`
+`gksu caja`
 
 * using cinnamon, 
-* `gksu nemo`
+`gksu nemo`
+
+* using xfce
+`gksu thunar`
 
 one last thing, consider **super user dangerous and unforgiving**, don’t make mistakes or changes you cant reverse, given a choice between file delete and trash, **choose trash**, **trash does not disappear immediately**, **delete is immediate**.
 
