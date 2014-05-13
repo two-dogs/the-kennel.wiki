@@ -4,6 +4,7 @@ A good starting place to learn about Linux and Mint;
 * http://sourceforge.net/projects/linuxcommand/files/TLCL/
 
 Mint specific documentation;
+* http://www.linuxmint.com/
 * http://www.linuxmint.com/documentation.php
 * http://userbase.kde.org/Welcome_to_KDE_UserBase
 * http://cinnamon.linuxmint.com/
