@@ -8,6 +8,7 @@ Mint specific documentation;
 * http://userbase.kde.org/Welcome_to_KDE_UserBase
 * http://cinnamon.linuxmint.com/
 * http://wiki.mate-desktop.org/
+* http://mate-desktop.org/blog/
 * http://www.linuxmint.com/rel_petra_xfce_whatsnew.php
 * http://docs.xfce.org/
 
