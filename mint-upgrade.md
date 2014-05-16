@@ -6,3 +6,6 @@ to upgrade from mint-16-rc to mint-16-stable look here;
 
 **to install LM-17-RC**
 * http://ftp.heanet.ie/pub/linuxmint.com/testing/
+
+**to install LM-17-RC via torrent**
+* http://torrents.linuxmint.com/
