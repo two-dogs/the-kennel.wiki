@@ -8,3 +8,6 @@ follow the links for instructions;
 * http://en.wikipedia.org/wiki/Synaptic_(software)
 * https://help.ubuntu.com/community/SynapticHowto
 * https://translate.google.com/?hl=en&tab=wT
+
+locate a ppa;
+* https://github.com/two-dogs/the-kennel/wiki/personal-package-archive
