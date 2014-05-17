@@ -9,3 +9,6 @@ How to install Linux on UEFI systems where GRUB fail to install;
 
 To check for uefi on a win machine;
 * http://kb.parallels.com/en/115815
+
+how to **disable UEFI** from the win8/8.1 side
+* http://itsfoss.com/disable-uefi-secure-boot-in-windows-8/
