@@ -3,6 +3,7 @@ Follow the link/s to possible options,
 * https://wiki.ubuntu.com/EFIBootLoaders 
 * https://help.ubuntu.com/community/UEFI 
 * https://wiki.archlinux.org/index.php/Unified_Extensible_Firmware_Interface
+* http://www.linuxmint.com/rel_qiana_mate.php (uefi specific issues)
 
 How to install Linux on UEFI systems where GRUB fail to install;
 * http://community.linuxmint.com/tutorial/view/858
