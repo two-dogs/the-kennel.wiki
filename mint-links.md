@@ -16,5 +16,6 @@ Mint specific documentation;
 Mint Mate Users Guide
 * http://www.linuxmint.com/documentation/user-guide/english_15.0.pdf
 
-Mint Cinnamon Bugs/Issues
+Mint Mate/Cinnamon Bugs/Issues
 * https://github.com/linuxmint/Cinnamon/issues
+* http://www.linuxmint.com/rel_qiana_mate.php
