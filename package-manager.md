@@ -4,6 +4,7 @@
 * remove packages(software)
 
 follow the links for instructions;
+* http://community.linuxmint.com/tutorial/view/1266
 * http://www.nongnu.org/synaptic/action.html
 * http://en.wikipedia.org/wiki/Synaptic_(software)
 * https://help.ubuntu.com/community/SynapticHowto
