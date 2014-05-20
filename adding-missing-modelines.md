@@ -28,3 +28,4 @@ ref:
 fyi, 
 * i always thought the order shown was confusing, so, the logical steps are, line #8 , #12/#6, #4
 * if all went well you will see your new modeline shown via the terminal execution of `xrandr`
+* and lastly, you dont see **sudo** anywhere above in terminal commands, **you dont need it**.
