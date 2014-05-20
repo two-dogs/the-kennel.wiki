@@ -18,4 +18,4 @@
 1. After the mode is entered, it needs to be added to the output using the --addmode command as explained above.
 
 ref: https://wiki.ubuntu.com/X/Config/Resolution#Adding_undetected_resolutions
-i always thought the order shown was confusing, so, the logical steps are, line #8 , #12/#7, #4
+i always thought the order shown was confusing, so, the logical steps are, line #8 , #12/#6, #4
