@@ -6,6 +6,7 @@ A good starting place to learn about Linux and Mint;
 Mint specific documentation;
 * http://www.linuxmint.com/
 * http://www.linuxmint.com/documentation.php
+* http://en.wikipedia.org/wiki/Linux_Mint
 * http://userbase.kde.org/Welcome_to_KDE_UserBase
 * http://cinnamon.linuxmint.com/
 * http://wiki.mate-desktop.org/
