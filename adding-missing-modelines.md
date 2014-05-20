@@ -19,5 +19,7 @@
 
 ref: 
 * https://wiki.ubuntu.com/X/Config/Resolution#Adding_undetected_resolutions
-* http://www.arachnoid.com/modelines/ 
-i always thought the order shown was confusing, so, the logical steps are, line #8 , #12/#6, #4
+* http://www.arachnoid.com/modelines/
+
+fyi, 
+* i always thought the order shown was confusing, so, the logical steps are, line #8 , #12/#6, #4
