@@ -1,6 +1,5 @@
-
+pilfered from https://wiki.ubuntu.com/X/Config/Resolution#Adding_undetected_resolutions
 ***
-
 1. Adding undetected resolutions
 1. Due to buggy hardware or drivers, your monitor's correct resolutions may not always be detected. For example, the EDID data block queried from your monitor may be incorrect.
 
