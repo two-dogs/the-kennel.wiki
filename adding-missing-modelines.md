@@ -17,5 +17,7 @@
 1. $ `xrandr --newmode "800x600_60.00"   38.25  800 832 912 1024  600 603 607 624 -hsync +vsync`
 1. After the mode is entered, it needs to be added to the output using the --addmode command as explained above.
 
-ref: https://wiki.ubuntu.com/X/Config/Resolution#Adding_undetected_resolutions
+ref: 
+* https://wiki.ubuntu.com/X/Config/Resolution#Adding_undetected_resolutions
+* http://www.arachnoid.com/modelines/ 
 i always thought the order shown was confusing, so, the logical steps are, line #8 , #12/#6, #4
