@@ -18,4 +18,5 @@ To upgrade mint, see;
 
 * now you are ready for a 'dist-upgrade', i recommend using 'aptitude' with the 'safe-upgrade' option
 * via terminal execute `sudo aptitude update && sudo aptitude safe-upgrade`
-* unless you are absolutely sure you want to keep the old configuration/s for all asked requests to change i recommend allowing the change to the new config, the default is to keep the old, so you need to answer with a 'Y' to 'change to provider....'in most cases,  
+* unless you are absolutely sure you want to keep the old configuration/s for all asked requests to change i recommend allowing the change to the new config, the default is to keep the old, so you need to answer with a 'Y' to 'change to provider....' in most cases.
+* after reboot once the upgrade is complete then upgrade again via updater(the gui) 
