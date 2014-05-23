@@ -9,7 +9,9 @@ To upgrade mint, see;
 
 **to upgrade lm-16-mate to lm-17-mate via dist-upgrade(the not recommended method that works for some), best done if you dont have ppa/s added or if added have a 'trusty' distro already included.**
 
-* via terminal execute `inxi -r` the output file/s shown are where changes (as in location of files and their names) need to be made, 
+* via terminal execute `inxi -r` the output file/s shown are where changes (as in location of files and their names) need to be made,
+ 
 1. where 'petra' is located/shown needs to change to 'qiana',
 1. and where 'saucy' is located/shown needs to change to 'trusty'
+
 * once the above changes have been made re-run `inxi -r` and insure the files look correct as per the above instructions.
