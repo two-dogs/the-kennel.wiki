@@ -11,7 +11,10 @@ To upgrade mint, see;
 
 * via terminal execute `inxi -r` the output file/s shown are where changes (as in location of files and their names) need to be made,
  
-1. where 'petra' is located/shown needs to change to 'qiana',
+1. where 'petra' is located/shown needs to change to 'qiana'
 1. and where 'saucy' is located/shown needs to change to 'trusty'
 
 * once the above changes have been made re-run `inxi -r` and insure the files look correct as per the above instructions.
+
+* now you are ready for a 'dist-upgrade', i recommend using 'aptitude' with the 'safe-upgrade' option
+1. via terminal execute `sudo aptitude update && sudo aptitude safe-upgrade`
