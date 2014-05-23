@@ -12,3 +12,4 @@ To upgrade mint, see;
 * via terminal execute `inxi -r` the output file/s shown are where changes (as in location of files and their names) need to be made, 
 * where 'petra' is located/shown needs to change to 'qiana',
 * and where 'saucy' is located/shown needs to change to 'trusty'
+* once the above changes have been made re-run `inxi -r` and insure the files look correct as per the above instructions.
