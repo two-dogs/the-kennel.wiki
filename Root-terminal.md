@@ -5,11 +5,10 @@ If you have something to **share** and the **output is not more than three(3) li
 
 ***
 
-If you are going to **share** the info/output **in chat**,then copy/paste the information/**output to http://pastie.org** or what ever pastebin you prefer and **share the link**.
+If you are going to **share** the info/output **in chat**,then copy/paste the information/**output to http://pastie.org or http://dpaste.com** or what ever pastebin you prefer and **share the link**.
 
 ***
 
 Thnks.
 
 [INXI FYI](https://github.com/two-dogs/the-kennel/wiki/inxi-quick-primer)
-
