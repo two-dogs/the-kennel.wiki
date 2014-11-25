@@ -1,0 +1,1 @@
+`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -Ei -B1 -A1 'warn|fail|error|critical' /var/log/syslog) >> ~/Documents/trouble-shoot-history.txt`
