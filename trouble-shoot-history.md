@@ -1,4 +1,4 @@
-copy/paste and execute via terminal the indented below in order to gather **system related output** which may help in trouble shooting the issue you are having,
+copy/paste and execute via terminal the indented below in order to gather **_system related output_** which may help in trouble shooting the issue you are having,
 
 `sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -Ei -B1 -A1 'warn|fail|error|critical' /var/log/syslog && date) >> ~/Documents/trouble-shoot-history.txt`
 
