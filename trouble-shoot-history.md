@@ -1,6 +1,6 @@
 copy/paste and execute via terminal the indented below in order to gather **_system related output_** which may help in trouble shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -Ei -B1 -A1 'warn|fail|error|critical' /var/log/syslog && date) >> ~/Documents/trouble-shoot-history.txt`
+`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B1 -A1 -Ei 'warn|fail|error|critical' /var/log/syslog && date) >> ~/Documents/trouble-shoot-history.txt`
 
 copy/paste and execute via terminal the indented below in order to gather **_xorg/X11/graphics output_** which may help in trouble shooting the issue you are having,
 
@@ -8,7 +8,7 @@ copy/paste and execute via terminal the indented below in order to gather **_xor
 
 copy/paste and execute via terminal the indented below in order to gather **_session/desktop/userspace output_** which may help in trouble shooting the issue you are having,
 
-`sudo inxi -U && (date && grep -Ei 'error|fail' ~/.xsession-errors && date) >> ~/Documents/trouble-shoot-history.txt`
+`sudo inxi -U && (date && grep -B1 -A1 -Ei 'error|fail' ~/.xsession-errors && date) >> ~/Documents/trouble-shoot-history.txt`
 
 
 ***
