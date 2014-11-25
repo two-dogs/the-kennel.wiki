@@ -6,4 +6,8 @@ copy/paste and execute via terminal the indented below in order to gather **_xor
 
 `sudo inxi -U && (date && inxi -c0 -MSsGxx && grep -B1 -A1 -Ewi 'kernel|conf|WW|EE' /var/log/Xorg.0.log && date) >> ~/Documents/trouble-shoot-history.txt`
 
+copy/paste and execute via terminal the indented below in order to gather **_session/desktop/userspace output_** which may help in trouble shooting the issue you are having,
+
+`sudo inxi -U && (date && grep -Ei 'error|fail' ~/.xsession-errors && date) >> ~/Documents/trouble-shoot-history.txt`
+
 the file is located in your user area, at ~/Documents/trouble-shoot-history.txt , use a file-manager (caja/nemo/dolphin/etc) to locate and click to open, to share the info/output in chat copy/paste the information/output to http://pastie.org or http://dpaste.com or what ever pastebin you prefer and share the link.
