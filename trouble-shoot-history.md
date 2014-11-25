@@ -2,7 +2,7 @@ copy/paste and execute via terminal the indented below in order to gather **_sys
 
 `sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -Ei -B1 -A1 'warn|fail|error|critical' /var/log/syslog && date) >> ~/Documents/trouble-shoot-history.txt`
 
-copy/paste and execute via terminal the indented below in order to gather **_xorg/X11/graphics outout_** which may help in trouble shooting the issue you are having,
+copy/paste and execute via terminal the indented below in order to gather **_xorg/X11/graphics output_** which may help in trouble shooting the issue you are having,
 
 `sudo inxi -U && (date && inxi -c0 -MSsGxx && grep -B1 -A1 -Ewi 'kernel|conf|WW|EE' /var/log/Xorg.0.log && date) >> ~/Documents/trouble-shoot-history.txt`
 
