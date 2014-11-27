@@ -22,4 +22,4 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 ***
 
 
-the file _**trouble-shoot-history.txt**_ output from the above execute/s is located in your user area, at `~/Documents/trouble-shoot-history.txt` , use a file-manager (caja/nemo/dolphin/etc) to locate and click to open, to share the info/output in chat copy/paste the information/output to http://pastie.org or http://dpaste.com or what ever pastebin you prefer and share the link.
+### the file _**trouble-shoot-history.txt**_ output from the above execute/s is located in your user area, at `~/Documents/trouble-shoot-history.txt` , use a file-manager (caja/nemo/dolphin/etc) to locate and click to open, to share the info/output in chat copy/paste the information/output to http://pastie.org or http://dpaste.com or what ever pastebin you prefer and share the link.
