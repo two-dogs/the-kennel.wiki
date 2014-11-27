@@ -1,9 +1,9 @@
 option-1, 
 copy/paste and execute `via terminal` the indented below in order to gather **_system related output_** which may help in trouble-shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B1 -A1 -Ei 'warn|fail|error|critical' /var/log/syslog && date) >> ~/Documents/trouble-shoot-history.txt`
+`cd ~/ && wget [https://raw.githubusercontent.com/two-dogs/the-kennel/master/system-sniff](https://raw.githubusercontent.com/two-dogs/the-kennel/master/system-sniff)
+`
 ***
-[https://raw.githubusercontent.com/two-dogs/the-kennel/master/system-sniff](https://raw.githubusercontent.com/two-dogs/the-kennel/master/system-sniff)
 
 option-2, 
 copy/paste and execute `via terminal` the indented below in order to gather **_xorg/X11/graphics output_** which may help in trouble shooting the issue you are having,
