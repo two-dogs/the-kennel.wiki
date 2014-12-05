@@ -10,4 +10,4 @@ For example, say something like;
 If you are going to **share** the info/output **in chat**,then copy/paste the information/**output to http://pastie.org or http://dpaste.com** or what ever pastebin you prefer and **share the link**.
 
 ***
-if you want to trouble-shoot yourself, try the instructions shown here, [trouble-shooting](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history)
+if you want to trouble-shoot yourself, some methods are shown here, [trouble-shooting](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history)
