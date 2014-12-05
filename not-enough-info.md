@@ -1,7 +1,7 @@
 You need to be more specific, the question/description of the issue/problem is too general. Same applies to 'i need help' or 'someone help me?'
 For example, say something like;
 * i am using mint-(version-13/17/17.x/??) on (desktop-kde/xfce/cinnamon/mate/??) or on a live-session?,
-* or execute via terminal `sudo inxi -U && inxi -Sxx` and share the output of 'inxi -Sxx' , then add the rest below. 
+* or execute via terminal `sudo inxi -U && inxi -MGSxx` and share the output of 'inxi -Sxx' , then add the rest below. 
 * i am having a problem with the (app/program/process), 
 * the issue is (fill in the rest).  
 
