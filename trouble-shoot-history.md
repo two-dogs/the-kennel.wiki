@@ -24,11 +24,11 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 
 
 ### To Share:
-the file _**`trouble-shoot-history.txt`**_ output from the above executed is located in your user area(/home/your-user-name/Documents/), at `~/Documents/trouble-shoot-history.txt` , and to share the current content you need to do two things, first install the method to share the output,
+the file _**`trouble-shoot-history.txt`**_ output from the above executed is located in your user area(/home/your-user-name/Documents/), at `~/Documents/trouble-shoot-history.txt` , and to share the current content you need to do two things, first install the method to share the output, this only needs to be done once unless you remove the package later;
 
 `sudo apt install gist` 
 
-this only needs to be done once unless you remove the package later and to share the content,
+ and to share the content;
 
 `cat ~/Documents/trouble-shoot-history.txt |gist-paste`
 
