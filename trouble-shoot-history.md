@@ -1,25 +1,25 @@
 option-1, 
 copy/paste and execute `via terminal` the indented below in order to gather **_system related output_** which may help in trouble-shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B2 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/Documents/trouble-shoot-history.txt`
+`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B2 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/Documents/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/Documents/trouble-shoot-history.txt"`
 ***
 
 option-2, 
 copy/paste and execute `via terminal` the indented below in order to gather **_xorg/X11/graphics output_** which may help in trouble shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -MSsGxx && grep -B1 -A1 -Ewi 'kernel|conf|WW|EE' /var/log/Xorg.0.log && date) > ~/Documents/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/Documents/trouble-shoot-history.txt`
+`sudo inxi -U && (date && inxi -c0 -MSsGxx && grep -B1 -A1 -Ewi 'kernel|conf|WW|EE' /var/log/Xorg.0.log && date) > ~/Documents/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/Documents/trouble-shoot-history.txt"`
 ***
 
 option-3, 
 copy/paste and execute `via terminal` the indented below in order to gather **_session/desktop/userspace output_** which may help in trouble-shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -MSGsxx && grep -Ei 'error|fail' ~/.xsession-errors && date) > ~/Documents/trouble-shoot-history.txt`
+`sudo inxi -U && (date && inxi -c0 -MSGsxx && grep -Ei 'error|fail' ~/.xsession-errors && date) > ~/Documents/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/Documents/trouble-shoot-history.txt"`
 ***
 
 option-4, 
 copy/paste and execute `via terminal` the indented below in order to gather **_installation/apt/aptitude/apt-get/synaptic/package-manager/software-manager/software-sources errors/glitches/history_** which may help in trouble shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -Sr && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log && date) > ~/Documents/trouble-shoot-history.txt`
+`sudo inxi -U && (date && inxi -c0 -Sr && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log && date) > ~/Documents/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/Documents/trouble-shoot-history.txt"`
 ***
 
 
