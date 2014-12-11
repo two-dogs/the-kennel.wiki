@@ -1,7 +1,7 @@
 option-1, 
 copy/paste and execute `via terminal` the indented below in order to gather **_system related output_** which may help in trouble-shooting the issue you are having,
 
-`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B2 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/Documents/trouble-shoot-history.txt"`
+`sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B2 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
 
 option-2, 
