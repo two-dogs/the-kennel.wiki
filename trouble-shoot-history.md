@@ -30,7 +30,7 @@ the file _**`trouble-shoot-history.txt`**_ output from the above executed is loc
 
  and to share the content;
 
-`cat ~/trouble-shoot-history.txt |gist-paste`
+`gist-paste ~/trouble-shoot-history.txt`
 
 you should get a link to a web page and you want to share the link.
 
