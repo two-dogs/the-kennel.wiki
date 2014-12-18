@@ -23,6 +23,8 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 ***
 option-network , [how is my general network state according to some Berkeley.edu smart heads](http://netalyzr.icsi.berkeley.edu/cli.html)
 
+***
+
 
 ### To Share:
 the file _**`trouble-shoot-history.txt`**_ output from the above executed is located in your user area(/home/your-user-name/..), at `~/trouble-shoot-history.txt` , and to share the current content you need to do two things, first install the method to share the output, this only needs to be done once unless you remove the package later;
