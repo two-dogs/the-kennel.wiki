@@ -21,7 +21,7 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 
 `sudo inxi -U && echo "Please wait...." ; (date && inxi -c0 -Sr && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log | tail --lines=30 && echo "errors-found-begin" && sudo apt update | grep -Ei 'fail|404' ; echo "errors-found-end" && date ) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
-option-network , [how is my general network state according to some Berkeley.edu smart heads](http://netalyzr.icsi.berkeley.edu/cli.html)
+option-network , [how is my general network state according to some Berkeley.edu smart heads](http://netalyzr.icsi.berkeley.edu/cli.html) and if you are wondering why via cli? my web-browser wont run the test, yours should not either, its java, and you dont want a _java_ capable web-browser, google why.
 
 ***
 
