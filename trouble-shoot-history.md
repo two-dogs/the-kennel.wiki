@@ -34,4 +34,4 @@ the file _**`trouble-shoot-history.txt`**_ output from the above executed is loc
 
 you should get a link to a web page and you want to share the link.
 
-to view the content use a file-manager (`caja/nemo/dolphin/etc`) to locate and click to open, an alternate method to share the the file content is use http://pastie.org or http://dpaste.com or what ever pastebin you prefer and _share the link_.
+to view the content use a file-manager (`caja/nemo/dolphin/etc`) to locate and click to open, an alternate method to share the the file content is use http://pastie.org or http://dpaste.com or what ever pastebin you prefer.
