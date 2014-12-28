@@ -24,6 +24,10 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 option-**dns** , [**how is my general network-dns state according to some Berkeley.edu smart heads**](http://netalyzr.icsi.berkeley.edu/cli.html) and if you are wondering why via cli? my web-browser wont run the test, yours should not either, its java, and you dont want a _java_ capable web-browser, google why.
 
 ***
+option-**drives **
+`sudo apt install simple-storage-manager && sudo ssm list > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
+
+***
 
 
 ### **To Share**:
