@@ -26,7 +26,7 @@ option-**dns** , [**how is my general network-dns state according to some Berkel
 ***
 option-**drives**
 
-`sudo apt install system-storage-manager && sudo ssm list > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
+`sudo apt install system-storage-manager && (sudo ssm list && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
 
