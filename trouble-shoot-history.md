@@ -29,7 +29,7 @@ option-**drives**
 `sudo apt install system-storage-manager && (sudo ssm list && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
-option-**grub**
+option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB**
 
 `(sudo dd bs=512 count=1 if=/dev/sda 2>/dev/null | strings) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
