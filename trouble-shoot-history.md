@@ -29,6 +29,11 @@ option-**drives**
 `sudo apt install system-storage-manager && (sudo ssm list && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
+option-**grub**
+
+`(sudo dd bs=512 count=1 if=/dev/sda 2>/dev/null | strings) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
+
+***
 
 
 ### **To Share**:
