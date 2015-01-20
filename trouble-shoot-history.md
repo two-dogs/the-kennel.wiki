@@ -29,7 +29,7 @@ option-**drives**
 `sudo apt install system-storage-manager && (sudo ssm list && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
-option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** , a nice tool to keep around is found at http://sourceforge.net/p/boot-repair/home/Home/ , with the tool you wont ever have to be forced into a 'install/re-install' simply because of a damaged missing grub.
+option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** , a nice tool to keep around is found at http://sourceforge.net/p/boot-repair/home/Home/ , with the tool you wont ever have to be forced into a 'install/re-install' simply because of a damaged/missing grub.
 
 `(sudo dd bs=512 count=1 if=/dev/sda 2>/dev/null | strings) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
