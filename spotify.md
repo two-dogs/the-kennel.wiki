@@ -1,4 +1,4 @@
-Spotify for Linux
+### Spotify for Linux 
 This is a preview build of Spotify for Linux. As a preview release this version is still unsupported, but we're running it ourselves and will try to make sure it keeps pace with its Mac and Windows siblings.
 
 So how do you get it? We've packaged it for Debian Squeeze/Ubuntu.
