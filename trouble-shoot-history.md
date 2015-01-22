@@ -26,7 +26,7 @@ option-**dns** , [**how is my general network-dns state according to some Berkel
 ***
 option-**drives**
 
-`sudo parted -l && lsblk -fm && inxi -c0 -Rduplo > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
+`(sudo parted -l && lsblk -fm && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
 option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** , a nice tool to keep around is found at http://sourceforge.net/p/boot-repair/home/Home/ , with the tool you wont ever have to be forced into a 'install/re-install' simply because of a damaged/missing grub.
