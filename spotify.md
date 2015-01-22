@@ -3,23 +3,27 @@ This is a preview build of Spotify for Linux. As a preview release this version 
 
 So how do you get it? We've packaged it for Debian Squeeze/Ubuntu.
 
-Debian
+### Debian
 1. Add this line to your list of repositories by editing your _/etc/apt/sources.list_
+
 `deb http://repository.spotify.com stable non-free`
 
 2. If you want to verify the downloaded packages,you will need to add our public key
+
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 94558F59`
 
 3. Run apt-get update
+
 `sudo apt-get update`
 
 4. Install spotify!
+
 `sudo apt-get install spotify-client`
 
 > above taken from this link, https://www.spotify.com/us/download/previews/
 
 
-Fedora
+### Fedora
 # 1. Download the repo rpm  (subsitute  fc21 and x86_64 for your fedora-release and arch if they are different)
 sudo yum install yum install http://trash.ulyaoth.net/trash/rpm/ulyaoth-1.0.0-1.fc21.x86_64.rpm 
 # 2. Install Spotify
