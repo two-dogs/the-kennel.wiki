@@ -1,1 +1,0 @@
-open terminal, execute 'alsamixer', for the card you have set in sound configuration, insure that '[Playback]' in case of sound out, and [Capture] in case of microphones does not show MM(mute), more info here, http://en.wikipedia.org/wiki/Alsamixer
