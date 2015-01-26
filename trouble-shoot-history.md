@@ -21,7 +21,7 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 
 `sudo inxi -U && echo "Please wait...." ; (date && inxi -c0 -Sr && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log | tail --lines=30 && echo "errors-found-begin" && sudo apt update | grep -Ei 'fail|404' ; echo "errors-found-end" && date ) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
-option-**networking**, gathers basic networking data with privacy switch (-z) and looks for network-manager running, the "To Share" instructions are at the bottom of the page.
+option-**network**, gathers basic networking data with privacy switch (-z) and looks for network-manager running, the "To Share" instructions are at the bottom of the page.
 
 `sudo inxi -U ; (date ; inxi -c0 -z -Nnxx ; dig google.com ; echo locate NM start ; ps -e |grep -i network ; echo locate NM end ; date) > trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
