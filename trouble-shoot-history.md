@@ -23,7 +23,7 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 ***
 option-**networking**, gathers basic networking data with privacy switch (-z) and looks for network-manager running, the "To Share" instructions are at the bottom of the page.
 
-`sudo inxi -U ; (date ; inxi -c0 -z -Nnxx ; dig google.com ; echo locate NM start ; ps -e |grep -i network ; echo locate NM end ; date) > trouble-shoot-history.txt`
+`sudo inxi -U ; (date ; inxi -c0 -z -Nnxx ; dig google.com ; echo locate NM start ; ps -e |grep -i network ; echo locate NM end ; date) > trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 
 ***
@@ -35,7 +35,7 @@ option-**dns** , [**how is my general network-dns state according to some Berkel
 ***
 option-**drives** , the "To Share" instructions are at the bottom of the page.
 
-`(sudo parted -l && lsblk -fm && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
+`sudo inxi -U ; (sudo parted -l && lsblk -fm && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
 option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** , a nice tool to keep around is found at http://sourceforge.net/p/boot-repair/home/Home/ , with the tool you wont ever have to be forced into a 'install/re-install' simply because of a damaged/missing grub , the "To Share" instructions are at the bottom of the page.
