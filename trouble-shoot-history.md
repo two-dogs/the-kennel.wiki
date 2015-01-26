@@ -21,6 +21,13 @@ copy/paste and execute `via terminal` the indented below in order to gather **_i
 
 `sudo inxi -U && echo "Please wait...." ; (date && inxi -c0 -Sr && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log | tail --lines=30 && echo "errors-found-begin" && sudo apt update | grep -Ei 'fail|404' ; echo "errors-found-end" && date ) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
+option-**networking**, gathers basic networking data with privacy switch (-z), the "To Share" instructions are at the bottom of the page.
+
+`inxi -c0 -z -Nnxx > trouble-shoot-history.txt`
+
+
+***
+
 option-**dns** , [**how is my general network-dns state according to some Berkeley.edu smart heads**](http://netalyzr.icsi.berkeley.edu/cli.html) and if you are wondering why via cli? my web-browser wont run the test, yours should not either, its java, and you dont want a _java_ capable web-browser, google why.
 
 > another nice tool for dns performance is https://code.google.com/p/namebench/ and can be installed via package-manager(synaptic), search for and install 'namebench'.
