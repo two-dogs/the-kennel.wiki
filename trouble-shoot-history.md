@@ -35,9 +35,14 @@ option-**drives** , the "To Share" instructions are at the bottom of the page.
 `sudo inxi -U ; (sudo parted -l && lsblk -fm && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
 ***
-option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** , a nice tool to keep around is found at http://sourceforge.net/p/boot-repair/home/Home/ , with the tool you wont ever have to be forced into a 'install/re-install' simply because of a damaged/missing grub , the "To Share" instructions are at the bottom of the page.
+### grub
+
+option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** ,the "To Share" instructions are at the bottom of the page.
 
 `(sudo dd bs=512 count=1 if=/dev/sda 2>/dev/null | strings) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
+
+> option-**grub-repair** [look here for a simple tool that wont force you into a re-install of system]
+(https://github.com/two-dogs/the-kennel/blob/master/option-grub-repair.md)
 
 ***
 
