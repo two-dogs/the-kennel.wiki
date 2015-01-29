@@ -4,7 +4,7 @@ copy/paste and execute `via terminal` the indented below in order to gather **_s
 `sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B1 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
 
-option-**xorg**, 
+option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/option-xorg.md) 
 copy/paste and execute `via terminal` the indented below in order to gather **_xorg/X11/graphics output_** which may help in trouble shooting the issue you are having, the "To Share" instructions are at the bottom of the page.
 
 `sudo inxi -U && (date && inxi -c0 -MSsGxx && xrandr && grep -B1 -A1 -Ewi 'kernel|conf|WW|EE' /var/log/Xorg.0.log && date && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log | grep -Ei 'nvidia|intel|fglrx') > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
