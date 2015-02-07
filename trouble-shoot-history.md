@@ -28,7 +28,7 @@ option-**dns** , [**how is my general network-dns state according to some Berkel
 > another nice tool for dns performance is https://code.google.com/p/namebench/ and can be installed via package-manager(synaptic), search for and install 'namebench'.
 
 ***
-option-**drives** , the "To Share" instructions are at the bottom of the page.
+option-**drives** , the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
 `sudo inxi -U ; (sudo parted -l && lsblk -fm && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
