@@ -9,13 +9,13 @@ option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/op
 ***
 
 option-**userspace**, 
-copy/paste and execute `via terminal` the indented below in order to gather **_session/desktop/userspace output_** which may help in trouble-shooting the issue you are having, the "To Share" instructions are at the bottom of the page.
+copy/paste and execute `via terminal` the indented below in order to gather **_session/desktop/userspace output_** which may help in trouble-shooting the issue you are having, the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
 `sudo inxi -U && (date && inxi -c0 -MSGsxx && grep -Ei 'error|fail' ~/.xsession-errors && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
 
 option-**packages**, 
-copy/paste and execute `via terminal` the indented below in order to gather **_installation/apt/aptitude/apt-get/synaptic/package-manager/software-manager/software-sources errors/glitches/history_** which may help in trouble shooting the issue you are having, the "To Share" instructions are at the bottom of the page.
+copy/paste and execute `via terminal` the indented below in order to gather **_installation/apt/aptitude/apt-get/synaptic/package-manager/software-manager/software-sources errors/glitches/history_** which may help in trouble shooting the issue you are having, the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
 `sudo inxi -U && echo "Please wait...." ; (date && inxi -c0 -Sr && grep -Ei 'setting up|configuration|removing|err|fail|log started|log ended' /var/log/apt/term.log | tail --lines=30 && echo "errors-found-begin" && sudo apt update | grep -Ei 'fail|404' ; echo "errors-found-end" && date ) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
@@ -35,7 +35,7 @@ option-**drives** , the "To Share" instructions are at the bottom of the page.
 ***
 ### grub
 
-option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** ,the "To Share" instructions are at the bottom of the page.
+option-**grub**, the command shown below would look for grub in /dev/sd**a** the typical location, if you know grub to be placed elsewhere then change the command below to suit, ie: /dev/sd**b** etc, if grub is located as expected the output should include **GRUB** ,the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
 `(sudo dd bs=512 count=1 if=/dev/sda 2>/dev/null | strings) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 
