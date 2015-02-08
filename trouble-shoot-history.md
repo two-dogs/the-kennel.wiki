@@ -1,13 +1,16 @@
+### system
 option-**system**, 
 copy/paste and execute `via terminal` the indented below in order to gather **_system related output_** which may help in trouble-shooting the issue you are having, the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
 `sudo inxi -U && (date && inxi -c0 -Fzxxtcm5 && grep -B1 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
 
+### xorg
 option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/option-xorg.md). 
 
 ***
 
+### userspace
 option-**userspace**, 
 copy/paste and execute `via terminal` the indented below in order to gather **_session/desktop/userspace output_** which may help in trouble-shooting the issue you are having, the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
@@ -28,6 +31,7 @@ option-**dns** , [**how is my general network-dns state according to some Berkel
 > another nice tool for dns performance is https://code.google.com/p/namebench/ and can be installed via package-manager(synaptic), search for and install 'namebench'.
 
 ***
+### drives
 option-**drives** , the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
 `sudo inxi -U ; (sudo parted -l && lsblk -fm && inxi -c0 -Rduplo) > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
