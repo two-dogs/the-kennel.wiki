@@ -1,8 +1,7 @@
 ### system
 option-**system**, 
-[go here, ](https://github.com/two-dogs/the-kennel/blob/master/option-system.md)
+[go here.](https://github.com/two-dogs/the-kennel/blob/master/option-system.md)
 
-`sudo inxi -U && (date && [ -d /sys/firmware/efi ] && echo "EFI boot on HDD" || echo "Legacy boot on HDD" && inxi -c0 -Fzxxtcm5 && grep -B1 -A1 -Ei 'fail|error|critical' /var/log/syslog && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
 
 ### xorg
