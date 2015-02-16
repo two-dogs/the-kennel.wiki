@@ -13,7 +13,6 @@ option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/op
 option-**userspace**, 
 [go here.](https://github.com/two-dogs/the-kennel/blob/master/option-userspace.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
-`sudo inxi -U && (date && inxi -c0 -MSGsxxtcm20 && grep -Ei 'error|fail' ~/.xsession-errors && date) > ~/trouble-shoot-history.txt | echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
 ***
 ### packages
 option-**packages**, 
