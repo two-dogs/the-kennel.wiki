@@ -36,8 +36,6 @@ option-**drives** , [go here for Drive-Partition help](https://github.com/two-do
 
 option-**grub**, [go here for the instructions,](https://github.com/two-dogs/the-kennel/blob/master/option-grub.md),the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
 
-`(sudo dd bs=512 count=1 if=/dev/sda 2>/dev/null | strings && [ -d /sys/firmware/efi ] && echo "EFI boot on HDD" || echo "Legacy boot on HDD") > ~/trouble-shoot-history.txt && echo "Done, the log has been saved to ~/trouble-shoot-history.txt"`
-
 > option-**grub-repair** [look here for a simple tool that wont force you into a re-install of system]
 (https://github.com/two-dogs/the-kennel/blob/master/option-grub-repair.md)
 
