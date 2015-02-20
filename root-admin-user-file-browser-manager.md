@@ -27,3 +27,6 @@ one last thing, consider **super user dangerous and unforgiving**, don’t make 
 have fun,
 
 Two_Dogs
+
+ref: https://help.ubuntu.com/community/RootSudo#Graphical_sudo 
+ref: mint users can use root account, the first admin-user account password is root-pass.
