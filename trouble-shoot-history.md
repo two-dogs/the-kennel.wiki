@@ -11,11 +11,11 @@ option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/op
 
 ### userspace
 option-**userspace**, 
-[go here.](https://github.com/two-dogs/the-kennel/blob/master/option-userspace.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
+[go here.](https://github.com/two-dogs/the-kennel/blob/master/option-userspace.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
 ### packages
-option-**packages**,[go here, ](https://github.com/two-dogs/the-kennel/blob/master/option-packages.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
+option-**packages**,[go here, ](https://github.com/two-dogs/the-kennel/blob/master/option-packages.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
 ### network
@@ -29,12 +29,12 @@ option-**dns** , [**how is my general network-dns state according to some Berkel
 
 ***
 ### drives
-option-**drives** , [go here for Drive-Partition help](https://github.com/two-dogs/the-kennel/blob/master/option-drives.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
+option-**drives** , [go here for Drive-Partition help](https://github.com/two-dogs/the-kennel/blob/master/option-drives.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
 ### grub
 
-option-**grub**, [go here for the instructions,](https://github.com/two-dogs/the-kennel/blob/master/option-grub.md),the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/wiki/trouble-shoot-history#to-share).
+option-**grub**, [go here for the instructions,](https://github.com/two-dogs/the-kennel/blob/master/option-grub.md),the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 > option-**grub-repair** [look here for a simple tool that wont force you into a re-install of system]
 (https://github.com/two-dogs/the-kennel/blob/master/option-grub-repair.md)
