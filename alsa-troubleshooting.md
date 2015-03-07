@@ -1,3 +1,4 @@
+### Sound Issues, Alsa driver, and Pulseaudio sound server related
 follow the instructions found here, http://itsfoss.com/fix-sound-ubuntu-1304-quick-tip/ , otherwise follow instructions here https://wiki.ubuntu.com/Audio/AlsaInfo
 
 
