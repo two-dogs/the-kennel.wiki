@@ -40,6 +40,7 @@ option-**grub**, [go here for the instructions,](https://github.com/two-dogs/the
 (https://github.com/two-dogs/the-kennel/blob/master/option-grub-repair.md)
 
 ***
+### sound
 option-**sound**, [go here for the instructions,](https://github.com/two-dogs/the-kennel/blob/master/option-sound.md)
 
 ***
