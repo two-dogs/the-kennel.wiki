@@ -1,1 +1,0 @@
-http://askubuntu.com/questions/294016/no-sound-in-ubuntu-13-04-only-dummy-output-device-listed may be resolved   following the instructions here,  https://github.com/two-dogs/the-kennel/wiki/alsa-troubleshooting
