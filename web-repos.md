@@ -1,1 +1,0 @@
-http://packages.linuxmint.com/index.php and Ubuntu-Mint http://packages.ubuntu.com/  offers up packages by distribution,
