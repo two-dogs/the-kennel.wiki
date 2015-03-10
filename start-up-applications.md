@@ -1,1 +1,0 @@
-![start-up applications panel](http://i.imgur.com/5QUtnLW.png)
