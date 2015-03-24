@@ -1,11 +1,11 @@
 ### system
 option-**system**, 
-[go here.](https://github.com/two-dogs/the-kennel/blob/master/option-system.md)
+[go here.](https://github.com/two-dogs/the-kennel/blob/master/option-system.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
 
 ### xorg
-option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/option-xorg.md). 
+option-**xorg**, [go here](https://github.com/two-dogs/the-kennel/blob/master/option-xorg.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md). 
 
 ***
 
@@ -19,7 +19,7 @@ option-**packages**,[go here, ](https://github.com/two-dogs/the-kennel/blob/mast
 
 ***
 ### network
-option-**network**, [go here for network help](https://github.com/two-dogs/the-kennel/blob/master/option-network.md)
+option-**network**, [go here for network help](https://github.com/two-dogs/the-kennel/blob/master/option-network.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
 ### dns
@@ -41,7 +41,7 @@ option-**grub**, [go here for the instructions,](https://github.com/two-dogs/the
 
 ***
 ### sound
-option-**sound**, [go here for the instructions,](https://github.com/two-dogs/the-kennel/blob/master/option-sound.md)
+option-**sound**, [go here for the instructions,](https://github.com/two-dogs/the-kennel/blob/master/option-sound.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
 
