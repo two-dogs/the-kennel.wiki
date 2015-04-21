@@ -18,6 +18,10 @@ option-**userspace**,
 option-**packages**,[go here, ](https://github.com/two-dogs/the-kennel/blob/master/option-packages.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
 ***
+### pstree
+option-**pstree**,[go here, ](https://github.com/two-dogs/the-kennel/blob/master/option-pstree.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
+
+***
 ### network
 option-**network**, [go here for network help](https://github.com/two-dogs/the-kennel/blob/master/option-network.md), the "To Share" instructions are [here.](https://github.com/two-dogs/the-kennel/blob/master/to-share.md).
 
