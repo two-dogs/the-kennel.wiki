@@ -1,6 +1,7 @@
 speed primer on **inxi**, http://smxi.org/docs/inxi-usage.htm
 ***
-the only **update** method thus far to the most current version of **inxi** is to execute via terminal:
+to update inxi on mint-17.2 and greater, https://github.com/two-dogs/the-kennel/blob/master/option-inxi.md , and 
+then **update** method to the most current version of **inxi** is to execute via terminal:
 
 `sudo inxi -U` 
 ***
