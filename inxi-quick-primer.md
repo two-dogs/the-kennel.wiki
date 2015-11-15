@@ -1,6 +1,3 @@
-# fyi, the brackets '[' and ']' encompass the text, only the txt is entered in chat window
-
-
 speed primer on **inxi**,
 ***
 the only **update** method thus far to the most current version of **inxi** is to execute via terminal:
